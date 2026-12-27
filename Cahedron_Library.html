@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cahedron Library</title>
+  <link rel="icon" href="data:image/jpeg;base64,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" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #121111;
+      --bar: #171515;
+      --box: #1a1818;
+      --box-hover: #211e1e;
+      --code: #0d0c0c;
+      --border: #2f2a2a;
+      --border-hi: #4a4040;
+      --fg: #f1eded;
+      --muted: #9a8f8f;
+      --dim: #5d5555;
+      --red: #e51d24;
+      --red-dk: #ba141a;
+      --gold: #ffe285;
+      --sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--sans);
+      font-size: 14px;
+      line-height: 1.45;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; font-size: inherit; }
+
+    header {
+      background: var(--bar);
+      border-bottom: 2px solid var(--red);
+    }
+
+    .head-in {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 18px;
+      height: 54px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.01em;
+    }
+
+    .brand img {
+      width: 28px;
+      height: 28px;
+      border-radius: 3px;
+      border: 1px solid #000;
+      display: block;
+      object-fit: cover;
+    }
+
+    .auth-btn {
+      height: 32px;
+      padding: 0 12px;
+      background: #232020;
+      color: var(--fg);
+      border: 1px solid var(--border-hi);
+      border-radius: 3px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .auth-btn:hover { background: #2c2727; border-color: #665959; }
+    .auth-btn.live { background: var(--gold); color: #111; border-color: #000; font-weight: 600; }
+
+    main { flex: 1; width: 100%; }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 22px 18px 48px;
+      display: grid;
+      grid-template-columns: 1fr 236px;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .wrap.wide { grid-template-columns: 1fr; max-width: 900px; }
+    .wrap.studio { grid-template-columns: 1fr; max-width: 1080px; }
+
+    .list-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .list-head h1 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .count-txt {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .card {
+      background: var(--box);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 14px 15px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-height: 108px;
+    }
+
+    .card:hover {
+      background: var(--box-hover);
+      border-color: var(--border-hi);
+    }
+
+    .card-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card h2 {
+      margin: 2px 0 0;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: #fff;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      flex: 1;
+    }
+
+    .date {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 2px;
+      font-family: var(--mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      background: #2a2525;
+      color: #dcd4d4;
+      border: 1px solid #3c3434;
+    }
+
+    .badge-single { background: var(--gold); color: #111; border-color: #c9b05c; }
+    .badge-multi { background: var(--red); color: #fff; border-color: var(--red-dk); }
+
+    .badge-type {
+      text-transform: none;
+      font-weight: 500;
+      letter-spacing: 0;
+    }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
+
+    .empty {
+      border: 1px solid var(--border);
+      background: var(--box);
+      border-radius: 3px;
+      padding: 36px 20px;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    .empty strong {
+      display: block;
+      color: var(--fg);
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    aside.side {
+      background: var(--box);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 14px;
+      position: sticky;
+      top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .input, .select, .textarea {
+      width: 100%;
+      background: var(--code);
+      color: var(--fg);
+      border: 1px solid var(--border-hi);
+      border-radius: 3px;
+      padding: 7px 9px;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .input::placeholder, .textarea::placeholder { color: #756b6b; }
+    .input:focus, .select:focus, .textarea:focus { border-color: var(--red); }
+
+    .side-sec { display: flex; flex-direction: column; gap: 4px; }
+
+    .side-lbl {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .nav-item {
+      width: 100%;
+      padding: 6px 8px;
+      border: 0;
+      border-left: 2px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      text-align: left;
+      font-size: 13px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-item:hover { color: var(--fg); background: #221e1e; }
+    .nav-item.active {
+      color: #fff;
+      font-weight: 600;
+      border-left-color: var(--red);
+      background: #242020;
+    }
+
+    .nav-item span:last-child { font-family: var(--mono); font-size: 11px; color: var(--dim); }
+    .nav-item.active span:last-child { color: var(--gold); }
+
+    .type-list { display: flex; flex-wrap: wrap; gap: 5px; }
+
+    .tbtn {
+      padding: 3px 7px;
+      border: 1px solid var(--border-hi);
+      border-radius: 2px;
+      background: var(--code);
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 11px;
+      cursor: pointer;
+    }
+
+    .tbtn:hover { color: var(--fg); border-color: #6b5e5e; }
+    .tbtn.active { background: var(--gold); color: #111; border-color: #c9b05c; font-weight: 600; }
+
+    .yt-a {
+      display: block;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .yt-a:hover { color: var(--gold); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border: 1px solid var(--border-hi);
+      border-radius: 3px;
+      background: #242020;
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .btn:hover { background: #2f2a2a; }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-red { background: var(--red); border-color: var(--red-dk); color: #fff; font-weight: 600; }
+    .btn-red:hover { background: var(--red-dk); }
+    .btn-gold { background: var(--gold); border-color: #c9b05c; color: #111; font-weight: 600; }
+    .btn-gold:hover { background: #f2d26d; }
+    .btn-sm { padding: 4px 9px; font-size: 12px; }
+
+    .detail-box {
+      background: var(--box);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+
+    .detail-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .detail-box h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .detail-box p { margin: 0; color: #ccc3c3; font-size: 13.5px; }
+
+    .setup-box {
+      margin-top: 12px;
+      padding: 9px 11px;
+      border-left: 3px solid var(--gold);
+      background: #14120d;
+      font-size: 13px;
+      color: #e6d7a1;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-bottom: -1px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .tab {
+      padding: 7px 11px;
+      border: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      border-radius: 3px 3px 0 0;
+      background: #151313;
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 12px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tab:hover { color: var(--fg); }
+    .tab.active {
+      background: var(--code);
+      color: #fff;
+      border-color: var(--border-hi);
+      border-bottom-color: var(--code);
+    }
+
+    .code-wrap {
+      border: 1px solid var(--border-hi);
+      border-radius: 0 3px 3px 3px;
+      background: var(--code);
+      overflow: hidden;
+    }
+
+    .code-wrap.solo { border-radius: 3px; }
+
+    .code-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 8px 12px;
+      background: #171515;
+      border-bottom: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 12px;
+    }
+
+    .code-body {
+      overflow-x: auto;
+      padding: 12px 0;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #eee6e3;
+    }
+
+    .lines { display: table; width: 100%; border-collapse: collapse; }
+    .lr { display: table-row; }
+    .ln {
+      display: table-cell;
+      width: 42px;
+      padding: 0 11px;
+      text-align: right;
+      color: #524a4a;
+      user-select: none;
+    }
+    .lc { display: table-cell; padding: 0 14px 0 4px; white-space: pre; }
+
+    .tk-kw { color: #ff7c7f; font-weight: 600; }
+    .tk-str { color: #ffe285; }
+    .tk-com { color: #6c6361; font-style: italic; }
+    .tk-num { color: #9ad1ff; }
+    .tk-fn { color: #ffae68; }
+    .tk-bool { color: #cfa2ff; }
+
+    .auth-box {
+      max-width: 390px;
+      margin: 44px auto;
+      background: var(--box);
+      border: 1px solid var(--border-hi);
+      border-radius: 3px;
+      padding: 24px;
+    }
+
+    .auth-box h1 { margin: 0 0 6px; font-size: 18px; }
+    .auth-box p { margin: 0 0 16px; color: var(--muted); font-size: 13px; }
+
+    .msg {
+      padding: 8px 10px;
+      border: 1px solid;
+      border-radius: 2px;
+      font-size: 12.5px;
+      margin-bottom: 12px;
+    }
+
+    .msg-err { background: #2b1415; border-color: #7c2428; color: #ffb3b5; }
+    .msg-ok { background: #211d11; border-color: #6b5b26; color: var(--gold); }
+
+    .studio-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .studio-top h1 { margin: 0; font-size: 18px; }
+
+    .studio-grid {
+      display: grid;
+      grid-template-columns: 1fr 270px;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .s-panel {
+      background: var(--box);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 16px;
+    }
+
+    .s-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 540px;
+      overflow-y: auto;
+      margin-top: 10px;
+    }
+
+    .s-item {
+      border: 1px solid var(--border);
+      background: var(--code);
+      border-radius: 2px;
+      padding: 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field { margin-bottom: 11px; }
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      color: #c8bebe;
+      margin-bottom: 4px;
+    }
+
+    .r2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .r3 { display: grid; grid-template-columns: 1.2fr 0.8fr 1.2fr; gap: 8px; margin-bottom: 8px; }
+
+    .seg {
+      display: inline-flex;
+      border: 1px solid var(--border-hi);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .seg button {
+      border: 0;
+      padding: 5px 11px;
+      background: var(--code);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .seg button.active { background: var(--gold); color: #111; font-weight: 600; }
+
+    .fblock {
+      border: 1px solid var(--border);
+      background: #151313;
+      border-radius: 3px;
+      padding: 11px;
+      margin-bottom: 10px;
+    }
+
+    .fblock-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .textarea.code-in {
+      min-height: 170px;
+      font-family: var(--mono);
+      font-size: 12px;
+      resize: vertical;
+      line-height: 1.5;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 10px 18px;
+    }
+
+    .foot-in {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .credits {
+      font-size: 9.5px;
+      color: var(--dim);
+      opacity: 0.55;
+      font-family: var(--mono);
+    }
+
+    .credits a:hover { color: var(--muted); }
+
+    .toast {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 120;
+      background: var(--fg);
+      color: #111;
+      border: 1px solid #000;
+      border-radius: 3px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+
+    .toast.show { opacity: 1; }
+
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 100;
+    }
+
+    .modal-bg.open { display: flex; }
+
+    .modal {
+      width: 100%;
+      max-width: 360px;
+      background: var(--box);
+      border: 1px solid var(--border-hi);
+      border-radius: 3px;
+      padding: 18px;
+    }
+
+    .modal h3 { margin: 0 0 6px; font-size: 15px; }
+    .modal p { margin: 0 0 16px; color: var(--muted); font-size: 13px; }
+
+    @media (max-width: 820px) {
+      .wrap, .studio-grid, .r2, .r3 { grid-template-columns: 1fr; }
+      aside.side { position: static; order: -1; }
+    }
+
+    @media (max-width: 580px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="head-in">
+      <a href="#/" class="brand">
+        <img src="data:image/jpeg;base64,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" alt="Cahedron" />
+        <span>Cahedron Library</span>
+      </a>
+      <button type="button" id="authBtn" class="auth-btn">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.6 7.6 0 0 1 8 4.69c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        <span id="authLabel">Sign in</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="root"></main>
+
+  <footer>
+    <div class="foot-in">
+      <div class="credits">cahedron library</div>
+      <div class="credits">built by devdev1 (discord) · owned by <a href="https://www.youtube.com/@RealCahedron" target="_blank" rel="noopener">@RealCahedron</a> (yt)</div>
+    </div>
+  </footer>
+
+  <div class="modal-bg" id="modalBg">
+    <div class="modal">
+      <h3 id="modalTitle">Delete script?</h3>
+      <p id="modalText">Removes it from scripts.json in your repository.</p>
+      <div style="display:flex;gap:8px;justify-content:flex-end;">
+        <button class="btn btn-sm" id="modalCancel" type="button">Cancel</button>
+        <button class="btn btn-sm btn-red" id="modalOk" type="button">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const CONFIG = {
+      REPO_OWNER: 'YOUR_GITHUB_USERNAME',
+      REPO_NAME: 'YOUR_REPO_NAME',
+      BRANCH: 'main',
+      DATA_FILE: 'scripts.json',
+      OAUTH_CLIENT_ID: 'YOUR_GITHUB_OAUTH_CLIENT_ID',
+      OAUTH_EXCHANGE_URL: 'https://YOUR-WORKER.workers.dev/auth/exchange',
+      YOUTUBE_URL: 'https://www.youtube.com/@RealCahedron'
+    };
+
+    const TOK_KEY = 'ch_gh_oauth_token';
+    const STATE_KEY = 'ch_gh_oauth_state';
+
+    const state = {
+      scripts: [],
+      q: '',
+      mode: 'all',
+      type: 'all',
+      sort: 'newest',
+      fileIdx: 0,
+      adminQ: '',
+      editingId: null,
+      draft: null,
+      saving: false,
+      modalFn: null
+    };
+
+    const $ = (s, r = document) => r.querySelector(s);
+    const root = $('#root');
+
+    function esc(v) {
+      return String(v ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function fmtDate(iso) {
+      if (!iso) return '';
+      const d = new Date(iso.length === 10 ? iso + 'T12:00:00' : iso);
+      return isNaN(d) ? iso : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    }
+
+    function slugify(s) {
+      return (s || 'script').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48) || 'script-' + Date.now();
+    }
+
+    function todayISO() {
+      return new Date().toISOString().slice(0, 10);
+    }
+
+    function toast(msg) {
+      const el = $('#toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => el.classList.remove('show'), 2000);
+    }
+
+    function getToken() { return sessionStorage.getItem(TOK_KEY) || ''; }
+
+    function setToken(tok) {
+      if (tok) sessionStorage.setItem(TOK_KEY, tok.trim());
+      else sessionStorage.removeItem(TOK_KEY);
+      syncAuthBtn();
+    }
+
+    function syncAuthBtn() {
+      const btn = $('#authBtn');
+      const lbl = $('#authLabel');
+      if (getToken()) {
+        btn.classList.add('live');
+        lbl.textContent = 'Studio';
+      } else {
+        btn.classList.remove('live');
+        lbl.textContent = 'Sign in';
+      }
+    }
+
+    function utf8ToB64(str) {
+      // Preserve UTF-8 characters before calling btoa
+      const bytes = new TextEncoder().encode(str);
+      let bin = '';
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return btoa(bin);
+    }
+
+    function startOAuth() {
+      if (CONFIG.OAUTH_CLIENT_ID.startsWith('YOUR_')) {
+        location.hash = '#/login';
+        return;
+      }
+      const csrf = crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2);
+      sessionStorage.setItem(STATE_KEY, csrf);
+      const url = new URL('https://github.com/login/oauth/authorize');
+      url.searchParams.set('client_id', CONFIG.OAUTH_CLIENT_ID);
+      url.searchParams.set('redirect_uri', location.origin + location.pathname);
+      url.searchParams.set('scope', 'public_repo');
+      url.searchParams.set('state', csrf);
+      location.href = url.toString();
+    }
+
+    async function handleOAuthCallback() {
+      const params = new URLSearchParams(location.search);
+      const code = params.get('code');
+      const retState = params.get('state');
+      if (!code) return false;
+
+      history.replaceState({}, '', location.origin + location.pathname + (location.hash || '#/'));
+      const saved = sessionStorage.getItem(STATE_KEY);
+      sessionStorage.removeItem(STATE_KEY);
+
+      if (!saved || saved !== retState) {
+        location.hash = '#/login';
+        renderLogin('OAuth state mismatch. Try signing in again.');
+        return true;
+      }
+
+      try {
+        const res = await fetch(CONFIG.OAUTH_EXCHANGE_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ code })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.access_token) throw new Error(data.error || 'OAuth exchange failed.');
+        await verifyRepoAccess(data.access_token);
+        setToken(data.access_token);
+        toast('Signed in');
+        location.hash = '#/admin';
+      } catch (err) {
+        location.hash = '#/login';
+        renderLogin(err.message);
+      }
+      return true;
+    }
+
+    async function verifyRepoAccess(token) {
+      const res = await fetch(`https://api.github.com/repos/${CONFIG.REPO_OWNER}/${CONFIG.REPO_NAME}`, {
+        headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' }
+      });
+      if (res.status === 401) throw new Error('GitHub rejected the token.');
+      if (res.status === 404) throw new Error('Repository not found. Check CONFIG.');
+      if (!res.ok) throw new Error(`GitHub returned HTTP ${res.status}.`);
+      const repo = await res.json();
+      if (!repo.permissions || repo.permissions.push !== true) {
+        throw new Error('This GitHub account lacks write access to the repo.');
+      }
+      return repo;
+    }
+
+    async function loadScripts() {
+      try {
+        const res = await fetch(`./${CONFIG.DATA_FILE}?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error();
+        const data = await res.json();
+        state.scripts = Array.isArray(data) ? data : (Array.isArray(data.scripts) ? data.scripts : []);
+      } catch {
+        state.scripts = [];
+      }
+    }
+
+    async function commitScripts(list, message) {
+      const token = getToken();
+      if (!token) throw new Error('Sign in with GitHub first.');
+      const url = `https://api.github.com/repos/${CONFIG.REPO_OWNER}/${CONFIG.REPO_NAME}/contents/${CONFIG.DATA_FILE}`;
+      const headers = {
+        Authorization: `Bearer ${token}`,
+        Accept: 'application/vnd.github+json',
+        'Content-Type': 'application/json'
+      };
+
+      let sha = null;
+      const g = await fetch(`${url}?ref=${encodeURIComponent(CONFIG.BRANCH)}&t=${Date.now()}`, { headers });
+      if (g.ok) sha = (await g.json()).sha;
+      else if (g.status === 401) { setToken(''); throw new Error('Session expired. Sign in again.'); }
+      else if (g.status !== 404) throw new Error(`Could not read ${CONFIG.DATA_FILE} (HTTP ${g.status}).`);
+
+      const payload = { version: 1, updatedAt: new Date().toISOString(), scripts: list };
+      const body = { message, content: utf8ToB64(JSON.stringify(payload, null, 2)), branch: CONFIG.BRANCH };
+      if (sha) body.sha = sha;
+
+      const p = await fetch(url, { method: 'PUT', headers, body: JSON.stringify(body) });
+      if (p.status === 401) { setToken(''); throw new Error('Session expired. Sign in again.'); }
+      if (p.status === 409) throw new Error('Conflict (409). Refresh and try again.');
+      if (!p.ok) {
+        const err = await p.json().catch(() => ({}));
+        throw new Error(err.message || `Save failed (HTTP ${p.status}).`);
+      }
+      return p.json();
+    }
+
+    function highlightLuau(line) {
+      const re = /(--.*$)|("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')|(\b(?:and|break|do|else|elseif|end|for|function|if|in|local|not|or|repeat|return|then|until|while|continue|export|type)\b)|(\b(?:true|false|nil)\b)|(\b\d+(?:\.\d+)?\b)|(\b[A-Za-z_][A-Za-z0-9_]*(?=\s*\())/g;
+      const out = [];
+      let last = 0, m;
+      while ((m = re.exec(line)) !== null) {
+        if (m.index > last) out.push(esc(line.slice(last, m.index)));
+        if (m[1]) out.push(`<span class="tk-com">${esc(m[1])}</span>`);
+        else if (m[2]) out.push(`<span class="tk-str">${esc(m[2])}</span>`);
+        else if (m[3]) out.push(`<span class="tk-kw">${esc(m[3])}</span>`);
+        else if (m[4]) out.push(`<span class="tk-bool">${esc(m[4])}</span>`);
+        else if (m[5]) out.push(`<span class="tk-num">${esc(m[5])}</span>`);
+        else if (m[6]) out.push(`<span class="tk-fn">${esc(m[6])}</span>`);
+        last = m.index + m[0].length;
+      }
+      if (last < line.length) out.push(esc(line.slice(last)));
+      return out.join('') || ' ';
+    }
+
+    function renderCode(code) {
+      const lines = String(code || '').replace(/\r\n/g, '\n').split('\n');
+      return `<div class="lines">${lines.map((ln, i) =>
+        `<div class="lr"><span class="ln">${i + 1}</span><span class="lc">${highlightLuau(ln)}</span></div>`
+      ).join('')}</div>`;
+    }
+
+    function copyText(text) {
+      const ok = () => toast('Copied');
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(ok).catch(() => fallbackCopy(text, ok));
+      } else fallbackCopy(text, ok);
+    }
+
+    function fallbackCopy(text, cb) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+      cb();
+    }
+
+    function downloadFile(name, text, mime = 'text/plain;charset=utf-8') {
+      const blob = new Blob([text], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = name;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    const isMulti = s => s.mode === 'multi' || (s.files && s.files.length > 1);
+    const typesOf = s => [...new Set((s.files || []).map(f => f.type))];
+
+    function filtered() {
+      const q = state.q.trim().toLowerCase();
+      let list = state.scripts.filter(s => {
+        const m = isMulti(s);
+        if (state.mode === 'single' && m) return false;
+        if (state.mode === 'multi' && !m) return false;
+        if (state.type !== 'all' && !typesOf(s).includes(state.type)) return false;
+        if (q) {
+          const hay = [s.title, s.summary, ...(s.tags || []), ...(s.files || []).map(f => f.name)].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      if (state.sort === 'az') list = [...list].sort((a, b) => a.title.localeCompare(b.title));
+      else if (state.sort === 'updated') list = [...list].sort((a, b) => String(b.updatedAt || '').localeCompare(String(a.updatedAt || '')));
+      else list = [...list].sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')));
+      return list;
+    }
+
+    function gridHTML(list) {
+      if (!state.scripts.length) {
+        return `<div class="empty"><strong>No scripts posted yet.</strong>Scripts uploaded by Cahedron will appear here.</div>`;
+      }
+      if (!list.length) {
+        return `<div class="empty"><strong>No matches.</strong>Try another search or filter.</div>`;
+      }
+      return `<div class="grid">${list.map(s => {
+        const m = isMulti(s);
+        return `
+          <article class="card" data-open="${esc(s.id)}">
+            <div class="card-row">
+              <span class="badge ${m ? 'badge-multi' : 'badge-single'}">${m ? `Multi · ${s.files.length}` : 'Single'}</span>
+              <span class="date">${esc(fmtDate(s.updatedAt || s.createdAt))}</span>
+            </div>
+            <h2>${esc(s.title)}</h2>
+            ${s.summary ? `<p>${esc(s.summary)}</p>` : ''}
+            <div class="tags">${typesOf(s).map(t => `<span class="badge badge-type">${esc(t)}</span>`).join('')}</div>
+          </article>
+        `;
+      }).join('')}</div>`;
+    }
+
+    function renderLibrary() {
+      const list = filtered();
+      const allCount = state.scripts.length;
+      const singleCount = state.scripts.filter(s => !isMulti(s)).length;
+      const multiCount = state.scripts.filter(isMulti).length;
+
+      root.innerHTML = `
+        <div class="wrap">
+          <section>
+            <div class="list-head">
+              <h1>Scripts</h1>
+              <span class="count-txt" id="countTxt">${list.length} / ${allCount}</span>
+            </div>
+            <div id="gridBox">${gridHTML(list)}</div>
+          </section>
+
+          <aside class="side">
+            <div class="side-sec">
+              <div class="side-lbl">Search</div>
+              <input id="sideSearch" class="input" type="search" placeholder="Find a script..." value="${esc(state.q)}" />
+            </div>
+
+            <div class="side-sec">
+              <div class="side-lbl">Show</div>
+              <button class="nav-item ${state.mode === 'all' ? 'active' : ''}" data-mode="all"><span>All Scripts</span><span>${allCount}</span></button>
+              <button class="nav-item ${state.mode === 'single' ? 'active' : ''}" data-mode="single"><span>Single</span><span>${singleCount}</span></button>
+              <button class="nav-item ${state.mode === 'multi' ? 'active' : ''}" data-mode="multi"><span>Multi-Script</span><span>${multiCount}</span></button>
+            </div>
+
+            <div class="side-sec">
+              <div class="side-lbl">Type</div>
+              <div class="type-list">
+                ${['all', 'Script', 'LocalScript', 'ModuleScript', 'Other'].map(t =>
+                  `<button class="tbtn ${state.type === t ? 'active' : ''}" data-type="${t}">${t === 'all' ? 'All' : t}</button>`
+                ).join('')}
+              </div>
+            </div>
+
+            <div class="side-sec">
+              <div class="side-lbl">Sort</div>
+              <select id="sortSel" class="select">
+                <option value="newest" ${state.sort === 'newest' ? 'selected' : ''}>Newest</option>
+                <option value="updated" ${state.sort === 'updated' ? 'selected' : ''}>Updated</option>
+                <option value="az" ${state.sort === 'az' ? 'selected' : ''}>A–Z</option>
+              </select>
+            </div>
+
+            <a class="yt-a" href="${esc(CONFIG.YOUTUBE_URL)}" target="_blank" rel="noopener">youtube.com/@RealCahedron ↗</a>
+          </aside>
+        </div>
+      `;
+
+      const bind = () => {
+        root.querySelectorAll('[data-open]').forEach(el => {
+          el.addEventListener('click', () => (location.hash = '#/script/' + encodeURIComponent(el.dataset.open)));
+        });
+      };
+      bind();
+
+      $('#sideSearch').addEventListener('input', e => {
+        state.q = e.target.value;
+        const next = filtered();
+        $('#gridBox').innerHTML = gridHTML(next);
+        $('#countTxt').textContent = `${next.length} / ${allCount}`;
+        bind();
+      });
+      root.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => { state.mode = b.dataset.mode; renderLibrary(); }));
+      root.querySelectorAll('[data-type]').forEach(b => b.addEventListener('click', () => { state.type = b.dataset.type; renderLibrary(); }));
+      $('#sortSel').addEventListener('change', e => { state.sort = e.target.value; renderLibrary(); });
+    }
+
+    function renderDetail(id) {
+      const s = state.scripts.find(x => x.id === id);
+      if (!s) {
+        root.innerHTML = `<div class="wrap wide"><section><a class="btn btn-sm" href="#/">← Back</a><div class="empty" style="margin-top:12px;"><strong>Script not found.</strong></div></section></div>`;
+        return;
+      }
+
+      const files = s.files || [];
+      const multi = isMulti(s);
+      if (state.fileIdx >= files.length) state.fileIdx = 0;
+      const f = files[state.fileIdx] || { name: 'Script.lua', type: 'Script', placement: 'ServerScriptService', code: '' };
+
+      root.innerHTML = `
+        <div class="wrap wide">
+          <section>
+            <div class="detail-box">
+              <div class="detail-top">
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <a class="btn btn-sm" href="#/">← Back</a>
+                  <span class="badge ${multi ? 'badge-multi' : 'badge-single'}">${multi ? `Multi · ${files.length}` : 'Single'}</span>
+                  <span class="date">${esc(fmtDate(s.updatedAt || s.createdAt))}</span>
+                </div>
+                ${s.youtubeUrl ? `<a class="btn btn-sm btn-red" href="${esc(s.youtubeUrl)}" target="_blank" rel="noopener">Video ↗</a>` : ''}
+              </div>
+              <h1>${esc(s.title)}</h1>
+              ${s.summary ? `<p>${esc(s.summary)}</p>` : ''}
+              ${s.setupNotes ? `<div class="setup-box"><strong>Setup:</strong> ${esc(s.setupNotes)}</div>` : ''}
+            </div>
+
+            ${multi ? `
+              <div class="tabs">
+                ${files.map((item, i) => `
+                  <button type="button" class="tab ${i === state.fileIdx ? 'active' : ''}" data-file="${i}">
+                    <span>${esc(item.name)}</span>
+                    <span class="badge badge-type">${esc(item.type)}</span>
+                  </button>
+                `).join('')}
+              </div>
+            ` : ''}
+
+            <div class="code-wrap ${multi ? '' : 'solo'}">
+              <div class="code-bar">
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <strong>${esc(f.name)}</strong>
+                  <span class="badge badge-type">${esc(f.type)}</span>
+                  <span class="badge badge-single">${esc(f.placement || 'ServerScriptService')}</span>
+                </div>
+                <div style="display:flex;gap:6px;">
+                  <button type="button" class="btn btn-sm btn-gold" id="copyBtn">Copy</button>
+                  <button type="button" class="btn btn-sm" id="dlBtn">.lua</button>
+                </div>
+              </div>
+              <div class="code-body">${renderCode(f.code)}</div>
+            </div>
+          </section>
+        </div>
+      `;
+
+      root.querySelectorAll('[data-file]').forEach(b => b.addEventListener('click', () => {
+        state.fileIdx = Number(b.dataset.file);
+        renderDetail(id);
+      }));
+      $('#copyBtn').addEventListener('click', () => copyText(f.code || ''));
+      $('#dlBtn').addEventListener('click', () => downloadFile(f.name || 'script.lua', f.code || ''));
+    }
+
+    function renderLogin(err = '') {
+      if (getToken()) { location.hash = '#/admin'; return; }
+      const configured = !CONFIG.OAUTH_CLIENT_ID.startsWith('YOUR_');
+      root.innerHTML = `
+        <div class="wrap wide">
+          <div class="auth-box">
+            <h1>Creator Sign In</h1>
+            <p>Sign in with the GitHub account that owns <code>${esc(CONFIG.REPO_OWNER)}/${esc(CONFIG.REPO_NAME)}</code>.</p>
+            ${err ? `<div class="msg msg-err">${esc(err)}</div>` : ''}
+            ${!configured ? `<div class="msg msg-ok">Fill in <code>OAUTH_CLIENT_ID</code>, <code>OAUTH_EXCHANGE_URL</code>, <code>REPO_OWNER</code>, and <code>REPO_NAME</code> in <code>CONFIG</code> inside <code>index.html</code>.</div>` : ''}
+            <button type="button" class="btn btn-red" style="width:100%;" id="startOAuthBtn">Sign in with GitHub</button>
+            <div style="margin-top:12px;"><a href="#/" style="font-size:12px;color:var(--muted);">← Back to library</a></div>
+          </div>
+        </div>
+      `;
+
+      $('#startOAuthBtn').addEventListener('click', () => {
+        if (!configured) { toast('Set OAuth config first'); return; }
+        startOAuth();
+      });
+    }
+
+    function emptyDraft(mode = 'single') {
+      return {
+        title: '', summary: '', tagsText: '', youtubeUrl: '', setupNotes: '', mode,
+        files: [{ name: 'MainScript.lua', type: 'Script', placement: 'ServerScriptService', code: '' }]
+      };
+    }
+
+    function syncDraft() {
+      if (!state.draft || !$('#dTitle')) return;
+      state.draft.title = $('#dTitle').value;
+      state.draft.summary = $('#dSummary').value;
+      state.draft.tagsText = $('#dTags').value;
+      state.draft.youtubeUrl = $('#dYt').value;
+      state.draft.setupNotes = $('#dNotes').value;
+      root.querySelectorAll('.fblock').forEach(el => {
+        const i = Number(el.dataset.idx);
+        if (!state.draft.files[i]) return;
+        state.draft.files[i].name = el.querySelector('[data-f="name"]').value;
+        state.draft.files[i].type = el.querySelector('[data-f="type"]').value;
+        state.draft.files[i].placement = el.querySelector('[data-f="placement"]').value;
+        state.draft.files[i].code = el.querySelector('[data-f="code"]').value;
+      });
+    }
+
+    function openConfirm(title, text, fn) {
+      $('#modalTitle').textContent = title;
+      $('#modalText').textContent = text;
+      state.modalFn = fn;
+      $('#modalBg').classList.add('open');
+    }
+
+    function uniqueId(base) {
+      let id = base, n = 2;
+      while (state.scripts.some(s => s.id === id)) id = `${base}-${n++}`;
+      return id;
+    }
+
+    function renderAdmin(banner = null) {
+      if (!getToken()) { location.hash = '#/login'; return; }
+      if (!state.draft) state.draft = emptyDraft('single');
+      const d = state.draft;
+      const q = state.adminQ.trim().toLowerCase();
+      const list = state.scripts.filter(s => !q || s.title.toLowerCase().includes(q));
+
+      root.innerHTML = `
+        <div class="wrap studio">
+          <section class="s-panel">
+            <div class="studio-top">
+              <div>
+                <h1>Studio</h1>
+                <div style="font-family:var(--mono);font-size:11.5px;color:var(--muted);">${esc(CONFIG.REPO_OWNER)}/${esc(CONFIG.REPO_NAME)}/${esc(CONFIG.DATA_FILE)}</div>
+              </div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <a class="btn btn-sm" href="#/">Library</a>
+                <button class="btn btn-sm" id="exportBtn" type="button">Export</button>
+                <label class="btn btn-sm" style="margin:0;">Import<input id="importIn" type="file" accept=".json" hidden /></label>
+                <button class="btn btn-sm btn-red" id="logoutBtn" type="button">Sign out</button>
+              </div>
+            </div>
+
+            ${banner ? `<div class="msg ${banner.type === 'err' ? 'msg-err' : 'msg-ok'}">${esc(banner.text)}</div>` : ''}
+
+            <div class="studio-grid">
+              <form id="scriptForm">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+                  <strong style="font-size:15px;">${state.editingId ? 'Edit Script' : 'Upload Script'}</strong>
+                  <div class="seg">
+                    <button type="button" data-dmode="single" class="${d.mode === 'single' ? 'active' : ''}">Single</button>
+                    <button type="button" data-dmode="multi" class="${d.mode === 'multi' ? 'active' : ''}">Multi-Script</button>
+                  </div>
+                </div>
+
+                <div class="r2">
+                  <div class="field"><label for="dTitle">Title</label><input id="dTitle" class="input" required placeholder="Script name" value="${esc(d.title)}" /></div>
+                  <div class="field"><label for="dTags">Tags</label><input id="dTags" class="input" placeholder="ui, movement, admin" value="${esc(d.tagsText)}" /></div>
+                </div>
+                <div class="field"><label for="dSummary">Description (optional)</label><input id="dSummary" class="input" placeholder="Short summary" value="${esc(d.summary)}" /></div>
+                <div class="r2">
+                  <div class="field"><label for="dYt">YouTube URL (optional)</label><input id="dYt" class="input" placeholder="https://youtube.com/watch?v=..." value="${esc(d.youtubeUrl)}" /></div>
+                  <div class="field"><label for="dNotes">Setup Notes (optional)</label><input id="dNotes" class="input" placeholder="RemoteEvents, folders, etc." value="${esc(d.setupNotes)}" /></div>
+                </div>
+
+                ${d.files.map((f, i) => `
+                  <div class="fblock" data-idx="${i}">
+                    <div class="fblock-top">
+                      <span>File ${i + 1}</span>
+                      ${d.mode === 'multi' ? `
+                        <div style="display:flex;gap:4px;">
+                          <button type="button" class="btn btn-sm" data-move="${i}:-1" ${i === 0 ? 'disabled' : ''}>↑</button>
+                          <button type="button" class="btn btn-sm" data-move="${i}:1" ${i === d.files.length - 1 ? 'disabled' : ''}>↓</button>
+                          <button type="button" class="btn btn-sm btn-red" data-rm="${i}" ${d.files.length <= 1 ? 'disabled' : ''}>Remove</button>
+                        </div>
+                      ` : ''}
+                    </div>
+                    <div class="r3">
+                      <input class="input" data-f="name" placeholder="ScriptName.lua" value="${esc(f.name)}" required />
+                      <select class="select" data-f="type">
+                        ${['Script', 'LocalScript', 'ModuleScript', 'Other'].map(t => `<option value="${t}" ${f.type === t ? 'selected' : ''}>${t}</option>`).join('')}
+                      </select>
+                      <input class="input" data-f="placement" placeholder="ServerScriptService" value="${esc(f.placement)}" required />
+                    </div>
+                    <textarea class="textarea code-in" data-f="code" placeholder="-- Paste Luau code" required>${esc(f.code)}</textarea>
+                  </div>
+                `).join('')}
+
+                ${d.mode === 'multi' ? `<button type="button" class="btn btn-sm btn-gold" id="addFileBtn" style="margin-bottom:12px;">+ Add Script</button>` : ''}
+
+                <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                  <button type="submit" class="btn btn-red" ${state.saving ? 'disabled' : ''}>${state.saving ? 'Saving...' : (state.editingId ? 'Save & Push' : 'Publish Script')}</button>
+                  ${state.editingId ? `<button type="button" class="btn" id="cancelEditBtn">Cancel</button>` : ''}
+                </div>
+              </form>
+
+              <div>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                  <strong style="font-size:13px;">Saved (${state.scripts.length})</strong>
+                  <button class="btn btn-sm btn-gold" id="newBtn" type="button">+ New</button>
+                </div>
+                <input id="adminSearch" class="input" type="search" placeholder="Filter..." value="${esc(state.adminQ)}" />
+                <div class="s-list">
+                  ${list.map(s => `
+                    <div class="s-item">
+                      <div style="font-weight:600;font-size:13px;">${esc(s.title)}</div>
+                      <div style="display:flex;gap:6px;align-items:center;">
+                        <span class="badge ${isMulti(s) ? 'badge-multi' : 'badge-single'}">${isMulti(s) ? `${s.files.length} files` : 'Single'}</span>
+                        <span class="date">${esc(fmtDate(s.updatedAt || s.createdAt))}</span>
+                      </div>
+                      <div style="display:flex;gap:4px;flex-wrap:wrap;">
+                        <button class="btn btn-sm" type="button" data-edit="${esc(s.id)}">Edit</button>
+                        <button class="btn btn-sm" type="button" data-dup="${esc(s.id)}">Copy</button>
+                        <button class="btn btn-sm btn-red" type="button" data-del="${esc(s.id)}">Del</button>
+                      </div>
+                    </div>
+                  `).join('') || `<div style="padding:18px;border:1px solid var(--border);color:var(--muted);font-size:12.5px;">No scripts yet.</div>`}
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+
+      $('#logoutBtn').addEventListener('click', () => {
+        setToken('');
+        state.editingId = null;
+        state.draft = null;
+        toast('Signed out');
+        location.hash = '#/';
+      });
+
+      $('#exportBtn').addEventListener('click', () => {
+        downloadFile('scripts.json', JSON.stringify({ version: 1, updatedAt: new Date().toISOString(), scripts: state.scripts }, null, 2), 'application/json');
+      });
+
+      $('#importIn').addEventListener('change', e => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const r = new FileReader();
+        r.onload = async () => {
+          try {
+            const parsed = JSON.parse(r.result);
+            const arr = Array.isArray(parsed) ? parsed : parsed.scripts;
+            if (!Array.isArray(arr)) throw new Error('Invalid scripts.json format.');
+            await commitScripts(arr, `import: ${arr.length} scripts`);
+            state.scripts = arr;
+            toast('Imported');
+            renderAdmin({ type: 'ok', text: `Imported ${arr.length} scripts.` });
+          } catch (ex) {
+            renderAdmin({ type: 'err', text: ex.message });
+          }
+        };
+        r.readAsText(file);
+      });
+
+      $('#newBtn').addEventListener('click', () => { state.editingId = null; state.draft = emptyDraft('single'); renderAdmin(); });
+
+      $('#adminSearch').addEventListener('input', e => {
+        state.adminQ = e.target.value;
+        renderAdmin();
+        const box = $('#adminSearch');
+        box.focus();
+        box.setSelectionRange(box.value.length, box.value.length);
+      });
+
+      root.querySelectorAll('[data-edit]').forEach(b => b.addEventListener('click', () => {
+        const s = state.scripts.find(x => x.id === b.dataset.edit);
+        if (!s) return;
+        state.editingId = s.id;
+        state.draft = {
+          title: s.title, summary: s.summary || '', tagsText: (s.tags || []).join(', '),
+          youtubeUrl: s.youtubeUrl || '', setupNotes: s.setupNotes || '',
+          mode: isMulti(s) ? 'multi' : 'single', files: structuredClone(s.files || [])
+        };
+        renderAdmin();
+      }));
+
+      root.querySelectorAll('[data-dup]').forEach(b => b.addEventListener('click', () => {
+        const s = state.scripts.find(x => x.id === b.dataset.dup);
+        if (!s) return;
+        state.editingId = null;
+        state.draft = {
+          title: s.title + ' Copy', summary: s.summary || '', tagsText: (s.tags || []).join(', '),
+          youtubeUrl: s.youtubeUrl || '', setupNotes: s.setupNotes || '',
+          mode: isMulti(s) ? 'multi' : 'single', files: structuredClone(s.files || [])
+        };
+        renderAdmin({ type: 'ok', text: 'Copied into editor.' });
+      }));
+
+      root.querySelectorAll('[data-del]').forEach(b => b.addEventListener('click', () => {
+        const s = state.scripts.find(x => x.id === b.dataset.del);
+        if (!s) return;
+        openConfirm(`Delete "${s.title}"?`, 'Commits the removal to scripts.json.', async () => {
+          const next = state.scripts.filter(x => x.id !== s.id);
+          try {
+            await commitScripts(next, `delete: ${s.title}`);
+            state.scripts = next;
+            if (state.editingId === s.id) { state.editingId = null; state.draft = emptyDraft('single'); }
+            toast('Deleted');
+            renderAdmin({ type: 'ok', text: `Deleted "${s.title}".` });
+          } catch (ex) {
+            renderAdmin({ type: 'err', text: ex.message });
+          }
+        });
+      }));
+
+      root.querySelectorAll('[data-dmode]').forEach(b => b.addEventListener('click', () => {
+        syncDraft();
+        state.draft.mode = b.dataset.dmode;
+        if (state.draft.mode === 'single' && state.draft.files.length > 1) state.draft.files = [state.draft.files[0]];
+        renderAdmin();
+      }));
+
+      const addBtn = $('#addFileBtn');
+      if (addBtn) addBtn.addEventListener('click', () => {
+        syncDraft();
+        state.draft.files.push({ name: `Script${state.draft.files.length + 1}.lua`, type: 'LocalScript', placement: 'StarterPlayer.StarterPlayerScripts', code: '' });
+        renderAdmin();
+      });
+
+      root.querySelectorAll('[data-rm]').forEach(b => b.addEventListener('click', () => {
+        syncDraft();
+        state.draft.files.splice(Number(b.dataset.rm), 1);
+        renderAdmin();
+      }));
+
+      root.querySelectorAll('[data-move]').forEach(b => b.addEventListener('click', () => {
+        syncDraft();
+        const [i, dir] = b.dataset.move.split(':').map(Number);
+        const j = i + dir;
+        if (j < 0 || j >= state.draft.files.length) return;
+        [state.draft.files[i], state.draft.files[j]] = [state.draft.files[j], state.draft.files[i]];
+        renderAdmin();
+      }));
+
+      const cancelBtn = $('#cancelEditBtn');
+      if (cancelBtn) cancelBtn.addEventListener('click', () => { state.editingId = null; state.draft = emptyDraft('single'); renderAdmin(); });
+
+      $('#scriptForm').addEventListener('submit', async e => {
+        e.preventDefault();
+        syncDraft();
+        const cur = state.draft;
+        const isEdit = !!state.editingId;
+        const id = isEdit ? state.editingId : uniqueId(slugify(cur.title));
+        const prev = isEdit ? state.scripts.find(x => x.id === id) : null;
+        const rec = {
+          id,
+          title: cur.title.trim(),
+          summary: cur.summary.trim(),
+          tags: cur.tagsText.split(',').map(t => t.trim().toLowerCase()).filter(Boolean),
+          youtubeUrl: cur.youtubeUrl.trim(),
+          setupNotes: cur.setupNotes.trim(),
+          mode: cur.mode === 'multi' ? 'multi' : 'single',
+          createdAt: prev ? prev.createdAt : todayISO(),
+          updatedAt: todayISO(),
+          files: cur.files.map(f => ({
+            name: f.name.trim() || 'Script.lua',
+            type: f.type,
+            placement: f.placement.trim() || 'ServerScriptService',
+            code: f.code
+          }))
+        };
+        const next = isEdit ? state.scripts.map(x => (x.id === id ? rec : x)) : [rec, ...state.scripts];
+        state.saving = true;
+        renderAdmin();
+        try {
+          await commitScripts(next, `${isEdit ? 'update' : 'add'}: ${rec.title}`);
+          state.scripts = next;
+          state.saving = false;
+          state.editingId = null;
+          state.draft = emptyDraft('single');
+          toast(isEdit ? 'Updated' : 'Published');
+          renderAdmin({ type: 'ok', text: `${isEdit ? 'Updated' : 'Published'} "${rec.title}".` });
+        } catch (ex) {
+          state.saving = false;
+          renderAdmin({ type: 'err', text: ex.message });
+        }
+      });
+    }
+
+    function router() {
+      syncAuthBtn();
+      const h = location.hash || '#/';
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      if (h.startsWith('#/script/')) {
+        state.fileIdx = 0;
+        renderDetail(decodeURIComponent(h.slice('#/script/'.length)));
+      } else if (h.startsWith('#/login')) {
+        renderLogin();
+      } else if (h.startsWith('#/admin')) {
+        renderAdmin();
+      } else {
+        renderLibrary();
+      }
+    }
+
+    $('#authBtn').addEventListener('click', () => {
+      location.hash = getToken() ? '#/admin' : '#/login';
+    });
+
+    $('#modalCancel').addEventListener('click', () => { $('#modalBg').classList.remove('open'); state.modalFn = null; });
+    $('#modalOk').addEventListener('click', () => {
+      const fn = state.modalFn;
+      $('#modalBg').classList.remove('open');
+      state.modalFn = null;
+      if (fn) fn();
+    });
+
+    window.addEventListener('hashchange', router);
+
+    (async () => {
+      await loadScripts();
+      const handled = await handleOAuthCallback();
+      if (!handled) router();
+    })();
+  </script>
+</body>
+</html>
